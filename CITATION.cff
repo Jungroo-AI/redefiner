@@ -6,6 +6,7 @@ version: 1.0.12
 license: Apache-2.0
 authors:
   - name: "Cibe Hariharan Kumaresan"
+    orcid: "https://orcid.org/0009-0001-7320-9951"
   - name: "Sethuraman T A"
   - name: "Jungroo AI Labs"
 url: "https://huggingface.co/jungroo-ai/redefiner-0.8b"
@@ -20,6 +21,7 @@ preferred-citation:
   title: "ReDefiNER: Rule-Defined Named Entity Recognition"
   authors:
     - name: "Cibe Hariharan Kumaresan"
+      orcid: "https://orcid.org/0009-0001-7320-9951"
     - name: "Sethuraman T A"
   year: 2026
   journal: "arXiv preprint arXiv:2612.14592"
