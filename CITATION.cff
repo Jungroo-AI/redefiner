@@ -23,6 +23,7 @@ preferred-citation:
     - name: "Sethuraman T A"
   year: 2026
   journal: "arXiv preprint arXiv:2612.14592"
+  doi: "10.48550/arXiv.2612.14592"
   url: "https://arxiv.org/abs/2612.14592"
   identifiers:
     - type: other

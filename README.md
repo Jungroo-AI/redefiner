@@ -969,7 +969,7 @@ licences, not by Apache-2.0; see [Datasets and licences][benchmark-licences].
 
 ## Citation
 
-The technical report is [arXiv:2612.14592][paper].
+The technical report is [arXiv:2612.14592][paper] (DOI [10.48550/arXiv.2612.14592](https://doi.org/10.48550/arXiv.2612.14592)).
 
 ```bibtex
 @misc{redefiner2026,
@@ -979,6 +979,7 @@ The technical report is [arXiv:2612.14592][paper].
   eprint        = {2612.14592},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2612.14592},
   url           = {https://arxiv.org/abs/2612.14592}
 }
 ```
