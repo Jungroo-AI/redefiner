@@ -80,6 +80,15 @@ class StepCache:
         self.rec = recurrent_states
         return recurrent_states
 
+    # transformers 5.25 on: how many per-token recurrent states to keep (for speculative decoding). Zero gives the
+    # single chunked pass and one final state, as before 5.25.
+    def get_recurrent_states_to_keep(self, layer_idx):
+        return 0
+
+    # transformers 5.25 on count single-token conv updates; that path is never taken while recording the past.
+    def increase_count(self, layer_idx, state_idx=0):
+        pass
+
     def state(self):
         return self.kv if self.kv is not None else (self.conv, self.rec)
 

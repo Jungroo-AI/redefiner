@@ -3,8 +3,15 @@
 Changes to the `redefiner` package and its documentation. The model weights are the same in every release
 (1.0, October 2026).
 
-## Unreleased
+## 1.0.12 (2026-12-10)
 
+Same weights, and the same outputs as 1.0.11 for every valid input.
+
+- Works with transformers 5.19 to 5.27 (1.0.11 needed 5.19 to 5.24). transformers 5.25 asks the cache how many
+  per-token recurrent states to keep; the model keeps none, which is the single pass used before 5.25. Outputs are
+  identical to 1.0.11 on 5.19, 5.24, 5.25, 5.26 and 5.27.
+- The README, model card, CITATION.cff and package metadata cite the technical report,
+  [arXiv:2612.14592](https://arxiv.org/abs/2612.14592), and give the first author's full name.
 - Docs: an Integrations section in the README and model card lists the spaCy, Presidio, LangChain, LlamaIndex,
   NeMo Guardrails and Label Studio packages, with links to LangChain's middleware docs and Presidio's sample.
 
