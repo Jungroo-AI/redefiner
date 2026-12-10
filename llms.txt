@@ -6,7 +6,8 @@
 > text and never writes new text. The name is ReDefine + NER: you redefine what counts as an entity by editing a
 > rulebook, not by retraining. Runs on CPU or an NVIDIA GPU. Python package `redefiner`, weights
 > `jungroo-ai/redefiner-0.8b` on Hugging Face, Apache-2.0. Made by Jungroo AI Labs (https://jungroo.com); authors Cibe
-> Hariharan K and Sethuraman T A; released October 2026. English text only.
+> Hariharan Kumaresan and Sethuraman T A; released October 2026. Technical report:
+> https://arxiv.org/abs/2612.14592. English text only.
 
 Install: `pip install redefiner` (Python 3.10+). On Linux with an NVIDIA GPU, `pip install "redefiner[gpu]"`.
 

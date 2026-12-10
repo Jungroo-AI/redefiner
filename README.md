@@ -8,9 +8,9 @@ An open-source 0.8B model that pulls entities and details out of text by followi
 
 <sub>On CrossNER AI it scores 68.1 F1 on a CPU server, about 5 F1 behind Claude Haiku 5.5 (73.1) and 4.3 behind Gemini 3.1 Pro (72.4), given the same rulebook. [How it compares, including where it loses](#against-frontier-models)</sub>
 
-[![CI][ci-badge]][ci]
+[![arXiv][arxiv-badge]][paper] [![CI][ci-badge]][ci]
 
-[Quickstart](#quickstart) · [Label mode](#label-mode) · [See a rule at work](#see-a-rule-at-work) · [Benchmarks](#benchmarks) · [HTTP server](#http-server) · [Limitations](#limitations) · [Weights][weights]
+[Quickstart](#quickstart) · [Label mode](#label-mode) · [See a rule at work](#see-a-rule-at-work) · [Benchmarks](#benchmarks) · [HTTP server](#http-server) · [Limitations](#limitations) · [Weights][weights] · [Paper][paper]
 
 </div>
 
@@ -89,7 +89,7 @@ Need it on your own data? We write and test rulebooks with you and run ReDefiNER
 | Benchmarks | Against five frontier models and against published research models: [results](#benchmarks) |
 | Licence | Apache-2.0: free to use, change and share, including in commercial products |
 | Release | Weights 1.0 (October 2026), package 1.0.11 ([changes][changelog]) |
-| Made by | [Jungroo AI Labs][jungroo]; authors Cibe Hariharan K and Sethuraman T A |
+| Made by | [Jungroo AI Labs][jungroo]; authors Cibe Hariharan Kumaresan and Sethuraman T A; [paper][paper] |
 
 ## Quickstart
 
@@ -969,13 +969,17 @@ licences, not by Apache-2.0; see [Datasets and licences][benchmark-licences].
 
 ## Citation
 
+The technical report is [arXiv:2612.14592][paper].
+
 ```bibtex
 @misc{redefiner2026,
-  title  = {ReDefiNER: Rule-Defined Named Entity Recognition},
-  author = {{Cibe Hariharan K} and {Sethuraman T A} and {Jungroo AI Labs}},
-  year   = {2026},
-  url    = {https://huggingface.co/jungroo-ai/redefiner-0.8b},
-  note   = {Release 1.0}
+  title         = {ReDefiNER: Rule-Defined Named Entity Recognition},
+  author        = {Cibe Hariharan Kumaresan and {Sethuraman T A}},
+  year          = {2026},
+  eprint        = {2612.14592},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.14592}
 }
 ```
 
@@ -987,6 +991,8 @@ Created by [Jungroo AI Labs][jungroo]. For help putting it to work on your own d
 [jungroo]: https://jungroo.com
 [ci-badge]: https://github.com/jungroo-ai/redefiner/actions/workflows/ci.yml/badge.svg
 [weights]: https://huggingface.co/jungroo-ai/redefiner-0.8b
+[paper]: https://arxiv.org/abs/2612.14592
+[arxiv-badge]: https://img.shields.io/badge/arXiv-2612.14592-b31b1b.svg
 [ci]: https://github.com/jungroo-ai/redefiner/actions/workflows/ci.yml
 [jungroo-redefiner]: https://jungroo.com/redefiner/
 [compare-gliner]: https://jungroo.com/redefiner/vs-gliner
