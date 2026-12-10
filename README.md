@@ -969,7 +969,7 @@ licences, not by Apache-2.0; see [Datasets and licences][benchmark-licences].
 
 ## Citation
 
-The technical report is [arXiv:2612.14592][paper] (DOI [10.48550/arXiv.2612.14592](https://doi.org/10.48550/arXiv.2612.14592)).
+The technical report is [arXiv:2612.14592][paper] (DOI [10.48550/arXiv.2612.14592][doi]).
 
 ```bibtex
 @misc{redefiner2026,
@@ -993,6 +993,7 @@ Created by [Jungroo AI Labs][jungroo]. For help putting it to work on your own d
 [ci-badge]: https://github.com/jungroo-ai/redefiner/actions/workflows/ci.yml/badge.svg
 [weights]: https://huggingface.co/jungroo-ai/redefiner-0.8b
 [paper]: https://arxiv.org/abs/2612.14592
+[doi]: https://doi.org/10.48550/arXiv.2612.14592
 [arxiv-badge]: https://img.shields.io/badge/arXiv-2612.14592-b31b1b.svg
 [ci]: https://github.com/jungroo-ai/redefiner/actions/workflows/ci.yml
 [jungroo-redefiner]: https://jungroo.com/redefiner/
