@@ -24,4 +24,5 @@ no retraining.
 The hosted demo has been switched off. This page shows how to run ReDefiNER on your own machine. The demo app's
 code is in [`space/`](https://github.com/jungroo-ai/redefiner/tree/main/space) of the
 [GitHub repo](https://github.com/jungroo-ai/redefiner); the weights are at
-[jungroo-ai/redefiner-0.8b](https://huggingface.co/jungroo-ai/redefiner-0.8b).
+[jungroo-ai/redefiner-0.8b](https://huggingface.co/jungroo-ai/redefiner-0.8b), and the technical report is
+[arXiv:2612.14592](https://arxiv.org/abs/2612.14592).
